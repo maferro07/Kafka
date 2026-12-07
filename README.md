@@ -23,3 +23,17 @@ enriquecer la información y almacenarla en MongoDB.
 - Python
 - Docker
 - Ubuntu
+
+## Actividad 2: Pipeline de Dos Topics
+
+- productor_sensor.py: genera datos de sensores.
+- filtro_alertas.py: filtra temperaturas superiores a 30 °C.
+- consumidor_mongodb.py: almacena las alertas en MongoDB.
+
+## Actividad 3: Spark Structured Streaming
+
+- spark_conteo.py: contabiliza las alertas por sensor
+  y actualiza los resultados cada 5 segundos.
+- spark_ventana.py: calcula la temperatura promedio
+  por sensor en ventanas de 30 segundos con
+  desplazamientos de 10 segundos.
